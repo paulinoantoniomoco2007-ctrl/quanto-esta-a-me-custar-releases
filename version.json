@@ -1,11 +1,11 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
+  "versionCode": 2,
+  "versionName": "1.1",
   "packageName": "com.aistudio.quantoestamecustar.qemkao",
-  "releaseNotes": "Update android-release.yml\n\nActualização",
-  "publishedAt": "2026-12-28T16:59:18Z",
-  "sha256": "04b4f5da1a9237d125c08c2cb5a81e2a3233011c838734a4158e3d52b18845f1",
-  "sizeBytes": 16730407,
+  "releaseNotes": "feat(license): include default credentials in license activation and bump version to 1.1",
+  "publishedAt": "2026-12-28T19:15:58Z",
+  "sha256": "11a75e99e688b17f89e2958e586dc8af5b2a5883be92ddfe84f48aef01bf88a5",
+  "sizeBytes": 16730397,
   "minSdkVersion": 24,
-  "downloadUrl": "https://github.com/paulinoantoniomoco2007-ctrl/quanto-esta-a-me-custar-releases/releases/download/v1.0-1/Quanto-Esta-a-Me-Custar-v1.0.apk"
+  "downloadUrl": "https://github.com/paulinoantoniomoco2007-ctrl/quanto-esta-a-me-custar-releases/releases/download/v1.1-2/Quanto-Esta-a-Me-Custar-v1.1.apk"
 }
