@@ -2,10 +2,10 @@
   "versionCode": 1,
   "versionName": "1.0",
   "packageName": "com.aistudio.quantoestamecustar.qemkao",
-  "releaseNotes": "Update android-release.yml\n\nCorreção da instalação do Android SDK no GitHub Actions e remoção do erro sdkmanager tools.",
-  "publishedAt": "2026-12-28T13:28:09Z",
-  "sha256": "e07b77ea075209a44512bd5aa414ff5f04f24f11f524c4bb075db34fe380b3f8",
-  "sizeBytes": 16730578,
+  "releaseNotes": "Update android-release.yml\n\nUpdate",
+  "publishedAt": "2026-12-28T16:06:25Z",
+  "sha256": "76abd0e4ef7d39f8f4d0cb5eae2229e1f37c993b32228885c61de9315bffb3cb",
+  "sizeBytes": 16714635,
   "minSdkVersion": 24,
   "downloadUrl": "https://github.com/paulinoantoniomoco2007-ctrl/quanto-esta-a-me-custar-releases/releases/download/v1.0-1/Quanto-Esta-a-Me-Custar-v1.0.apk"
 }
